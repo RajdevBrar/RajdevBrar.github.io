@@ -63,7 +63,34 @@ body.sticky-bottom-footer {
 .profile {
   img {
     width: 100%;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
   }
+
+  margin-bottom: 1rem;
+
+  &.float-right {
+    margin-left: 1.5rem;
+  }
+
+  &.float-left {
+    margin-right: 1.5rem;
+  }
+}
+
+// About page section headings
+.post {
+  .clearfix {
+    h3 {
+      margin-top: 2rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1.5px solid var(--global-divider-color);
+    }
+  }
+}
+
+// About page paper entries — add spacing between items
+.post .clearfix p + p {
+  margin-top: 0.3rem;
 }
 
 // Content layout uses Bootstrap's grid system with responsive columns
